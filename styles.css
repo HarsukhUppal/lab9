@@ -1,0 +1,45 @@
+body {
+    background-color: #F3F6FA;
+    font-family: Arial, sans-serif;
+    margin: 30px;
+    color: #394B59;
+}
+
+h1 {
+    text-align: center;
+    color: #456B8A;
+}
+
+h2 {
+    color: #527D9B;
+}
+
+nav a {
+    color: #304F68;
+    margin: 15px;
+}
+
+img {
+    width: 100%;
+    height: 100vh;
+}
+
+
+button {
+    background-color: #739FC2;
+    color: white;
+}
+
+@media screen and (max-width: 600px) {
+    body {
+        margin: 10px;
+    }
+
+    nav a {
+        margin: 10px;
+    }
+
+    img {
+        width: 100%;
+    }
+}
